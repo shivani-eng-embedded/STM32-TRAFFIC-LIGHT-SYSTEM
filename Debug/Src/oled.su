@@ -1,0 +1,16 @@
+../Src/oled.c:32:6:OLED_Init	16	static
+../Src/oled.c:77:6:OLED_WriteCommand	32	static
+../Src/oled.c:96:6:OLED_WriteData	32	static
+../Src/oled.c:112:6:OLED_ClearPage	56	static
+../Src/oled.c:136:6:OLED_ClearPages	24	static
+../Src/oled.c:162:6:OLED_Clear	24	static
+../Src/oled.c:184:6:OLED_SetCursor	16	static
+../Src/oled.c:294:6:OLED_WriteChar	40	static
+../Src/oled.c:343:6:OLED_WriteString	16	static
+../Src/oled.c:357:6:OLED_WritePage	160	static
+../Src/oled.c:403:6:OLED_WriteHindiRuko	72	static
+../Src/oled.c:472:6:OLED_WriteHindiJao	72	static
+../Src/oled.c:515:6:OLED_WriteHindiBitmap	40	static
+../Src/oled.c:554:6:OLED_WriteJapaneseStop	64	static
+../Src/oled.c:593:6:OLED_WriteJapaneseWait	64	static
+../Src/oled.c:644:6:OLED_WriteJapaneseGo	64	static

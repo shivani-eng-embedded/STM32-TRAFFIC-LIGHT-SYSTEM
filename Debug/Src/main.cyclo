@@ -1,0 +1,15 @@
+../Src/main.c:37:6:delay	2
+../Src/main.c:44:6:I2C1_GPIOInit	1
+../Src/main.c:99:6:I2C1_Init	1
+../Src/main.c:120:6:TrafficLight_Init	1
+../Src/main.c:200:6:Pedestrian_Init	1
+../Src/main.c:216:6:Pedestrian_Crossing	6
+../Src/main.c:292:9:Pedestrian_ButtonPressed	2
+../Src/main.c:303:6:Buzzer_Init	1
+../Src/main.c:326:6:Buzzer_ON	1
+../Src/main.c:335:6:Buzzer_OFF	1
+../Src/main.c:345:6:Emergency_Init	1
+../Src/main.c:361:9:Emergency_ButtonPressed	2
+../Src/main.c:371:9:Countdown	8
+../Src/main.c:419:6:Emergency_Stop	2
+../Src/main.c:467:5:main	6
